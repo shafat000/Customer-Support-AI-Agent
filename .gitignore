@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+memory_store.json
+*.mp3
+*.wav
+*.m4a
+*.webm
+.qodo/
